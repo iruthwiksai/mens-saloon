@@ -1,0 +1,19 @@
+{
+  "name": "saloon-server",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "...",
+    "cors": "...",
+    "dotenv": "...",
+    "express": "...",
+    "jsonwebtoken": "...",
+    "pg": "..."
+  },
+  "devDependencies": {
+    "nodemon": "..."
+  }
+}
