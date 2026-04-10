@@ -1,3 +1,6 @@
 const router = require('express').Router();
-router.get('/test', (req, res) => res.json({ route: 'services works' }));
+const { getAllServices } = require('../controllers/service.controller');
+
+router.get('/', getAllServices);
+
 module.exports = router;
