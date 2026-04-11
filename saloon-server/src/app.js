@@ -7,7 +7,12 @@ const pool = require('./db/index');
 const app = express();
 
 app.use(express.json());
-app.use(cors({ origin: 'http://localhost:5173' }));
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'https://mens-saloon.vercel.app' // we'll update this with real URL later
+  ]
+}));
 
 app.use('/api/auth',     require('./routes/auth.routes'));
 app.use('/api/services', require('./routes/service.routes'));
