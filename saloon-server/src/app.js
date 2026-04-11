@@ -10,7 +10,8 @@ app.use(express.json());
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'https://mens-saloon.vercel.app' // we'll update this with real URL later
+    'https://mens-saloon.vercel.app',
+    process.env.CLIENT_URL
   ]
 }));
 
