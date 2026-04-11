@@ -13,6 +13,7 @@ app.use('/api/auth',     require('./routes/auth.routes'));
 app.use('/api/services', require('./routes/service.routes'));
 app.use('/api/bookings', require('./routes/booking.routes'));
 app.use('/api/admin',    require('./routes/admin.routes'));
+app.use('/api/staff', require('./routes/staff.routes'));
 
 app.get('/', (req, res) => {
   res.json({ message: 'Saloon API is running' });
